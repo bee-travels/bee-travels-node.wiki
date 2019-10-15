@@ -1,0 +1,1 @@
+This is a demo application meant to show case cloud native technologies. We plan to add as many languages as we could to make this useful for any demo purposes. Whether it is to show language specific things or tools.
