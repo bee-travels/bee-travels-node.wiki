@@ -1,1 +1,0 @@
-[Next Page](https://github.com/bee-travels/bee-travels/wiki/bee-travels-%F0%9F%90%9D)
