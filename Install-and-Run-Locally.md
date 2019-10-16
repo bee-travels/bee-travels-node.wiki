@@ -1,42 +1,22 @@
 ## Clone The Repo
 
-```
-git clone https://github.com/bee-travels/bee-travels.git
-```
-
-```
-cd bee-travels/src
+```bash
+$ git clone https://github.com/bee-travels/bee-travels.git
+$ cd bee-travels/src
 ```
 
 ## Run the API
 
-```
-cd destination
-```
-
-```
-npm install
-```
-
-```
-npm start
-```
-
-```
-cd ..
+```bash
+$ cd destination
+$ npm install
+$ npm start
 ```
 
 ## Run the Front End
 
 ```
-cd ui
+$ cd ui
+$ npm install
+$ npm start
 ```
-
-```
-npm install
-```
-
-```
-npm start
-```
-
